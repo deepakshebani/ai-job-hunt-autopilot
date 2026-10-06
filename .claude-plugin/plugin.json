@@ -1,0 +1,10 @@
+{
+  "name": "job-hunt-autopilot",
+  "version": "1.0.0",
+  "description": "AI job-search autopilot: finds fresh roles, writes a tailored ATS resume per job (X-Y-Z bullets, 90%+ keyword match), tracks applications on a dashboard and reads Gmail replies, with a human approving every submit.",
+  "author": { "name": "Deepak Shebani", "url": "https://github.com/deepakshebani" },
+  "homepage": "https://github.com/deepakshebani/ai-job-hunt-autopilot",
+  "repository": "https://github.com/deepakshebani/ai-job-hunt-autopilot",
+  "license": "MIT",
+  "keywords": ["job search", "resume", "ats", "career", "automation", "dashboard"]
+}

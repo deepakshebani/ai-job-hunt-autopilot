@@ -10,7 +10,9 @@
 ![Claude](https://img.shields.io/badge/Agent-Claude-56307d)
 ![License](https://img.shields.io/badge/License-MIT-a2431f)
 
-<img src="docs/images/dashboard.png" alt="Job Hunt Autopilot dashboard" width="900">
+<img src="docs/images/my-results.png" alt="My real Job Hunt Autopilot dashboard" width="900">
+
+<sub>My real dashboard after 2 days (employer names hidden)</sub>
 
 </div>
 
@@ -21,6 +23,27 @@
 Job hunting in sales and marketing is a volume game, but generic CVs get filtered out by ATS screening. Tailoring a resume, filling the form, logging it and checking replies takes 20–30 minutes per role. I wanted the quality of a hand-tailored application at the speed of automation, without fabricating anything and without giving up control.
 
 **In 2 days it helped me send 40+ applications in Dublin, each with its own resume scoring 90%+ against the job ad. It checks my Gmail regularly, so every reply (interview, rejection or confirmation) lands on the dashboard without me lifting a finger.**
+
+## My real results
+
+<img src="docs/images/my-results-kpis.png" alt="40 applications sent, 1 interview, 1 offer, 30 awaiting reply" width="900">
+
+| Metric | After 2 days |
+|---|---|
+| Applications sent | **40** (each with its own tailored resume) |
+| Average resume keyword match | **90%+** (every resume checked before sending) |
+| Interview stage | **1** |
+| Offers | **1** |
+| Awaiting reply | **30** |
+| Rejections logged automatically from Gmail | **8** |
+| Resumes ready, waiting on a sign-in or my decision | **10** |
+| Roles filtered out (language, visa, seniority, duplicate) | **6 dropped + dozens skipped at search** |
+
+| Board | Analytics |
+|---|---|
+| ![My board](docs/images/my-results-board.png) | ![My analytics](docs/images/my-results-analytics.png) |
+
+> Screenshots from my own tracker with employer names replaced. Everything else in this README uses fictional demo data.
 
 ## What it does
 
@@ -48,17 +71,62 @@ flowchart LR
     H --> J[Follow-ups · reminders<br/>analytics]
 ```
 
-## Screenshots
+## Dashboard features
 
-| Dashboard | Applications board |
+Open `dashboard/index.html` to try every feature with demo data (no install, no build step).
+
+### Overview
+| Feature | What it does | |
+|---|---|---|
+| **Stat cards** | Applications sent, interview stage, offers and awaiting reply, with numbers that count up. Click a card to filter the list. | ![Stat cards](docs/images/features/stat-cards.png) |
+| **Weekly activity** | Mon–Sun capsule bars for this week's applications, today highlighted. | ![Weekly chart](docs/images/features/weekly-chart.png) |
+| **Reminders** | Next interview (with an "Open email" button) or the most urgent follow-up. | ![Reminders](docs/images/features/reminders.png) |
+| **Latest applications** | The most recent roles with their stage pill. | ![Latest](docs/images/features/latest.png) |
+| **Inbox replies** | Every employer email from the Gmail scan, coloured by positive / rejection / confirmation. | ![Inbox](docs/images/features/inbox.png) |
+| **Response progress** | Half-donut of how many applications got a reply. | ![Gauge](docs/images/features/response-gauge.png) |
+| **Focus session timer** | Start, pause and stop a timer for time spent applying today. | ![Timer](docs/images/features/focus-timer.png) |
+| **Weekly goal** | Progress against your weekly target, always in the sidebar. | ![Goal](docs/images/features/goal-card.png) |
+
+### Applications
+| Feature | What it does |
 |---|---|
-| ![Dashboard](docs/images/dashboard.png) | ![Board](docs/images/board.png) |
-| **Calendar** | **Analytics** |
-| ![Calendar](docs/images/calendar.png) | ![Analytics](docs/images/analytics.png) |
-| **Dark mode + accent themes** | **Phone** |
-| ![Dark](docs/images/dashboard-dark.png) | <img src="docs/images/mobile.png" width="260"> |
+| **Drag-and-drop board** | To apply → Applied → Interview → Offer → Closed. Drag a card to change its stage, with Undo. Filter by SDR/BDR, Account/Sales, Marketing. |
+| ![Board](docs/images/board.png) | |
+| **List view** | Every application in a sortable table: fit score, source, applied date, follow-up date and latest email. |
+| ![List view](docs/images/features/list-view.png) | |
+| **Detail panel** | Click any application for a timeline (applied, follow-up, reply, interview, offer), an edit form, and an AI-drafted follow-up email. |
+| ![Detail panel](docs/images/features/detail-drawer.png) | |
+| **Add application** | Pop-up form over a blurred background; the counters update instantly. |
+| ![Add modal](docs/images/features/add-modal.png) | |
 
-> All screenshots use fictional demo data.
+### Finding things fast
+| Feature | |
+|---|---|
+| **Search (Ctrl K)** · type a company or role, use arrow keys and Enter to open it | ![Search](docs/images/features/search.png) |
+| **Notifications** · interviews, positive replies and follow-ups due | ![Notifications](docs/images/features/notifications.png) |
+
+### Calendar
+Month grid with applied dates, follow-ups, interviews and replies, plus an "on this day / coming up" agenda.
+
+![Calendar](docs/images/calendar.png)
+
+### Analytics
+| Feature | |
+|---|---|
+| **KPIs** · reply rate, positive outcomes, typical days to a reply, this week vs goal | ![KPIs](docs/images/features/analytics-kpis.png) |
+| **Applications per day** · last 30 days vs the previous 30, hover for daily counts and 7-day average | ![Trend](docs/images/features/trend-chart.png) |
+| **By source** · which job boards your applications came from | ![Source](docs/images/features/source-donut.png) |
+| **Activity heatmap** · 16 weeks of applying | ![Heatmap](docs/images/features/heatmap.png) |
+| **Outcome by role type** · positive / rejected / waiting per role family; click to filter | ![Roles](docs/images/features/role-outcomes.png) |
+
+### Contacts, settings and devices
+| Feature | |
+|---|---|
+| **Contacts** · recruiters and hiring managers, with copy-email and a link to their application | ![Contacts](docs/images/features/contacts.png) |
+| **Accent themes** · Forest, Ocean, Plum and Ember re-colour everything; light, dark or system theme | ![Settings](docs/images/settings.png) |
+| **Dark mode** | ![Dark](docs/images/dashboard-dark.png) |
+| **Phone layout** · sidebar becomes a bottom tab bar | <img src="docs/images/mobile.png" width="240"> |
+| **Export CSV** · one click from the sidebar | |
 
 ## Quick start
 
@@ -85,6 +153,26 @@ open ../dashboard/index.html          # or double-click it
 ```
 
 To use your own data, copy `resume_engine/profiles/sample_profile.json` to `profiles/me.json` (git-ignored) and add one JSON file per job in `resume_engine/jobs/`.
+
+## Use it as a Claude skill
+
+This repo is also a **Claude Code plugin** with two skills:
+
+| Skill | What it does |
+|---|---|
+| `job-hunt-autopilot` | Runs the full loop: set up your profile and answer bank, search fresh roles, tailor resumes, help you apply, log to the dashboard, track Gmail replies. |
+| `tailor-resume` | Paste a job ad, get one tailored X-Y-Z resume with its keyword score. |
+
+**Install in Claude Code:**
+
+```
+/plugin marketplace add deepakshebani/ai-job-hunt-autopilot
+/plugin install job-hunt-autopilot@ai-job-hunt-autopilot
+```
+
+Then just say *"help me apply for SDR jobs in Dublin"* or *"tailor my resume to this job ad"*.
+
+**Or as plain skills:** copy `skills/job-hunt-autopilot` and `skills/tailor-resume` into `~/.claude/skills/` (keep the repo next to them so the scripts are available), or zip a skill folder and upload it in Claude's Skills settings.
 
 ## The resume rules
 
@@ -117,6 +205,8 @@ ai-job-hunt-autopilot/
 ├── gmail_tracker/        classify.py · sample emails
 ├── job_search/           search.py (Firecrawl API)
 ├── agent/                PLAYBOOK.md (agent operating rules)
+├── skills/               Claude skills: job-hunt-autopilot · tailor-resume
+├── .claude-plugin/       plugin + marketplace manifests
 ├── docs/images/          screenshots
 └── output/               generated resumes (git-ignored)
 ```

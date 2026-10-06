@@ -1,0 +1,13 @@
+{
+  "name": "ai-job-hunt-autopilot",
+  "owner": { "name": "Deepak Shebani", "url": "https://github.com/deepakshebani" },
+  "metadata": { "description": "Job-search automation skills for Claude" },
+  "plugins": [
+    {
+      "name": "job-hunt-autopilot",
+      "source": "./",
+      "description": "Tailored ATS resumes, application dashboard, Gmail reply tracking and a human-in-the-loop apply workflow.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -498,7 +498,7 @@ function setStatus(id,status){const r=rows.find(x=>x.id===id);if(!r||r.status===
   toast(`${r.company} moved to ${LABEL[status]}`,()=>{const x=rows.find(y=>y.id===id);if(x)x.status=prev;renderAll();upd(id,{status:prev})})}
 
 /* ---------- count-up ---------- */
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches||location.hash.length>1;
 function countTo(el,to){const from=+el.dataset.v||0;el.dataset.v=to;if(reduce||from===to){el.textContent=to;return}const t0=performance.now();
   const step=t=>{const p=Math.min(1,(t-t0)/700);el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3)));if(p<1&&+el.dataset.v===to)requestAnimationFrame(step)};requestAnimationFrame(step)}
 
@@ -752,4 +752,7 @@ function localStore(key,seed){let data=store.get(key,null);if(!data){data={};see
   ccol.onSnapshot(s=>{contacts=s.docs.map(d=>({id:d.id,...d.data()}));renderContacts()});
   sdoc.onSnapshot(s=>{if(s.exists){settings={...settings,...s.data()};renderAll()}});
   claude.use("sample").then(s=>{sample=s});claude.use("downloads").then(d=>{downloads=d;if(!d)$("exportBtn").hidden=true})})();
+
+/* deep links for demos/screenshots: #open-<id>, #add, #q-<text>, #bell */
+const dl=setInterval(()=>{if(!rows.length)return;clearInterval(dl);const h=decodeURIComponent(location.hash.slice(1));const op=h.match(/open-([\w-]+)/);if(op)openDrawer(op[1]);if(/(^|-)add($|-)/.test(h))openAdd();const q=h.match(/q-([a-z ]+)/i);if(q){$("q").value=q[1];$("q").dispatchEvent(new Event("input"))}if(/(^|-)bell($|-)/.test(h))$("bellPop").hidden=false;document.querySelectorAll(".toast").forEach(t=>t.remove())},200);
 </script>
