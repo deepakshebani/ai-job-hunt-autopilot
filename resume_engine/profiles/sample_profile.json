@@ -1,0 +1,76 @@
+{
+  "_comment": "Fictional sample profile. Copy to profiles/me.json (git-ignored) and replace with your own facts. Never invent metrics.",
+  "name": "Sam Rivera",
+  "file_prefix": "Sam_Rivera_Resume",
+  "contact": ["Dublin, Ireland", "+353 00 000 0000", "sam.rivera@example.com", "linkedin.com/in/sam-rivera-example"],
+  "experience": [
+    {
+      "id": "field",
+      "title": "Senior Sales Executive",
+      "company": "BrightSave, Dublin",
+      "dates": "Feb 2026 - Present",
+      "bullets": {
+        "default": [
+          "Ranked Top Sales Rep of the Week for 3 consecutive weeks by building rapport quickly with residential and small business customers and handling objections face to face.",
+          "Hit weekly sales targets by planning daily activity, logging every lead in the CRM and repeating the pitch that converted best in each area."
+        ],
+        "sdr": [
+          "Ranked Top Sales Rep of the Week for 3 consecutive weeks by starting a high volume of cold conversations every day, qualifying interest quickly and handling objections face to face.",
+          "Hit weekly activity and sales targets by planning my day against KPIs, logging every lead and next step in the CRM and following up consistently."
+        ],
+        "mkt": [
+          "Ranked Top Sales Rep of the Week for 3 consecutive weeks by tailoring my message to each customer segment and testing which pitch converted best.",
+          "Fed customer insights back to the team by tracking conversion by area and message in the CRM."
+        ]
+      }
+    },
+    {
+      "id": "adsales",
+      "title": "Ad Sales Account Manager",
+      "company": "Global Ad Platform (agency partner)",
+      "dates": "Jul 2023 - Aug 2024",
+      "bullets": {
+        "default": [
+          "Achieved 108% of quota on a EUR 4M+ portfolio of 50+ business clients by growing existing accounts and winning new business against monthly and quarterly targets.",
+          "Grew a flagship account by 135% and cut its customer acquisition cost by 25% by understanding the client's needs and presenting tailored solutions.",
+          "Kept forecasts and customer records accurate for a EUR 4M+ portfolio by updating the CRM after every customer interaction."
+        ],
+        "sdr": [
+          "Achieved 108% of quota on a EUR 4M+ portfolio of 50+ business clients by running daily outbound calls, emails and LinkedIn messages against clear activity targets.",
+          "Booked qualified meetings for senior sellers across 50+ accounts by researching each prospect before calling and qualifying budget, authority, need and timing.",
+          "Kept pipeline and quarterly forecasts accurate for 50+ accounts by logging every call, next step and qualified lead in Salesforce."
+        ],
+        "mkt": [
+          "Achieved 108% of quota on a EUR 4M+ portfolio of 50+ advertisers by turning campaign data into clear recommendations clients acted on.",
+          "Grew a flagship account by 135% and cut its customer acquisition cost by 25% by optimising targeting, budget and ad formats based on performance data.",
+          "Helped 50+ advertisers understand their results by running performance reviews and explaining what the data meant in plain language."
+        ]
+      }
+    },
+    {
+      "id": "agency",
+      "title": "Digital Marketing Executive",
+      "company": "Northlight Digital",
+      "dates": "Jul 2020 - Aug 2022",
+      "bullets": {
+        "default": [
+          "Cut client acquisition cost by 45% and lifted client satisfaction by 32% across EUR 500K+ in annual Google and Meta Ads budgets by running structured A/B tests on ads and audiences."
+        ]
+      }
+    }
+  ],
+  "education": [
+    "MSc in Management (Business) | Dublin City University | 2024 - 2025",
+    "Bachelor of Technology (B.Tech) in Mechanical Engineering | 2016 - 2020"
+  ],
+  "skills": [
+    "Sales Tools: Salesforce CRM, HubSpot, LinkedIn Sales Navigator",
+    "AI & Automation: Python, Claude, OpenAI, prompt-driven workflows, this job-hunt autopilot",
+    "Analytics: Excel, Google Analytics, Tableau, SQL",
+    "Other: Fluent English | Dublin-based | Full Driving Licence | Available Immediately"
+  ],
+  "achievements": [
+    "Top Sales Representative of the Week for 3 consecutive weeks (2026)",
+    "Best Performance Award for exceeding revenue targets"
+  ]
+}

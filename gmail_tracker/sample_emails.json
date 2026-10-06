@@ -1,0 +1,7 @@
+[
+  {"from": "talent@northwind-saas.example", "subject": "Next steps for your SDR application", "snippet": "Hi Sam, thanks for applying. We'd love to schedule a call with our sales manager this week.", "date": "2026-10-05", "url": "https://mail.google.com/mail/#example1"},
+  {"from": "no-reply@ashbyhq.com", "subject": "Thank you for your application", "snippet": "Hi Sam, after careful consideration, we've decided not to move forward with your application for the Outbound SDR role at Bluepeak.", "date": "2026-10-05", "url": "https://mail.google.com/mail/#example2"},
+  {"from": "jobs-noreply@linkedin.com", "subject": "Your application was viewed by Harbour Ads", "snippet": "Your application was viewed by Harbour Ads.", "date": "2026-10-05", "url": "https://mail.google.com/mail/#example3"},
+  {"from": "careers@fernleaf.example", "subject": "Offer: Sales and Retention Advisor", "snippet": "Dear Sam, you have been selected as the best candidate for the role. Please find attached your offer.", "date": "2026-10-02", "url": "https://mail.google.com/mail/#example4"},
+  {"from": "security@somesite.example", "subject": "Your verification code", "snippet": "Your one-time code is 123456", "date": "2026-10-05", "url": "https://mail.google.com/mail/#example5"}
+]

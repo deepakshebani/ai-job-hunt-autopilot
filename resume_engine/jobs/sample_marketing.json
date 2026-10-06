@@ -1,0 +1,12 @@
+{
+  "slug": "Example_Agency_Account_Manager",
+  "company": "Example Digital Agency",
+  "role": "Account Manager (Digital Marketing)",
+  "kind": "mkt",
+  "summary": "Digital marketing account manager with 4+ years across agency and ad-platform roles. Ran EUR 500K+ a year in Google and Meta Ads for SMB clients, cutting acquisition cost by 45%, and looked after a EUR 4M+ portfolio of 50+ advertisers. Comfortable leading client calls, writing clear briefs, reading results across paid media, SEO, social and analytics, and explaining them in plain language. Uses AI tools daily.",
+  "competencies": ["Client Relationship Management", "Paid Media (Google Ads, Meta Ads)", "Google Analytics & Reporting", "Leading Client Calls", "Writing Briefs", "A/B Testing", "SEO & Social Media", "Presentations", "AI Tools (ChatGPT, Claude)"],
+  "keywords": ["clients", "paid media", "SEO", "social", "analytics", "briefs", "reporting", "Google Ads", "Meta", "client calls", "agency", "AI", "performance", "A/B"],
+  "overrides": {
+    "field.0": "Ranked Top Sales Rep of the Week for 3 consecutive weeks by tailoring my message to each customer segment and testing which pitch converted best, the same test-and-learn habit I use in paid media."
+  }
+}

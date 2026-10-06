@@ -1,0 +1,10 @@
+{
+  "slug": "Example_SaaS_SDR",
+  "company": "Example SaaS Co",
+  "role": "Sales Development Representative",
+  "kind": "sdr",
+  "summary": "Sales development rep with 4+ years of outbound and inbound prospecting into business decision makers. Finished at 108% of quota on a EUR 4M+ book of 50+ clients by running multi-channel outreach across phone, email and LinkedIn, holding discovery calls and booking qualified meetings for account executives. Confident on cold calls, coachable, and at home in Salesforce and LinkedIn Sales Navigator. Available immediately.",
+  "competencies": ["Outbound Prospecting", "Cold Calling & Objection Handling", "Email & LinkedIn Outreach", "Discovery Calls", "Inbound Lead Follow-up", "Lead Qualification", "Booking Meetings for Account Executives", "Salesforce CRM", "LinkedIn Sales Navigator", "B2B SaaS", "Coachability"],
+  "keywords": ["outbound", "prospecting", "decision makers", "phone", "email", "LinkedIn", "discovery", "inbound", "qualif", "meetings", "account executives", "CRM", "cold calls", "objection", "pipeline", "coachab", "quota"],
+  "overrides": {}
+}

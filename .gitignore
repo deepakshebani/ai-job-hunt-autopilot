@@ -1,0 +1,11 @@
+# generated resumes and personal data
+output/*
+!output/.gitkeep
+resume_engine/profiles/*
+!resume_engine/profiles/sample_profile.json
+*.docx
+!resume_engine/templates/*.docx
+.env
+__pycache__/
+*.pyc
+.DS_Store

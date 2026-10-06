@@ -1,0 +1,6 @@
+[
+  {"id": "northwind-sdr", "company": "Northwind SaaS", "role": "Sales Development Representative", "status": "applied"},
+  {"id": "bluepeak-sdr", "company": "Bluepeak", "role": "Outbound SDR", "status": "applied"},
+  {"id": "harbour-am", "company": "Harbour Ads", "role": "Ad Sales Account Manager", "status": "applied"},
+  {"id": "fernleaf-sra", "company": "Fernleaf", "role": "Sales and Retention Advisor", "status": "interview"}
+]
