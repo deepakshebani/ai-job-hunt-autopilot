@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/banner.png" alt="AI Job Hunt Autopilot: 40 applications in 2 days" width="100%">
+
 # AI Job Hunt Autopilot
 
 **An AI-assisted pipeline that finds fresh jobs, writes a tailored ATS-ready resume for each one, tracks every application on a live dashboard, and reads your inbox for replies, with a human approving every submit.**
@@ -9,6 +11,8 @@
 ![HTML/JS](https://img.shields.io/badge/Dashboard-HTML%20%2B%20JS-1d4f86)
 ![Claude](https://img.shields.io/badge/Agent-Claude-56307d)
 ![License](https://img.shields.io/badge/License-MIT-a2431f)
+
+**[My results](#my-real-results) · [Features](#dashboard-features) · [Quick start](#quick-start) · [Claude skill](#use-it-as-a-claude-skill)**
 
 <img src="docs/images/my-results.png" alt="My real Job Hunt Autopilot dashboard" width="900">
 
