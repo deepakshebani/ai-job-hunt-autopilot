@@ -20,7 +20,7 @@
 
 Job hunting in sales and marketing is a volume game, but generic CVs get filtered out by ATS screening. Tailoring a resume, filling the form, logging it and checking replies takes 20–30 minutes per role. I wanted the quality of a hand-tailored application at the speed of automation, without fabricating anything and without giving up control.
 
-**In the first 4 days it helped me send 40+ applications in Dublin, each with its own resume scoring 90%+ against the job ad, and every reply was logged automatically.**
+**In 2 days it helped me send 40+ applications in Dublin, each with its own resume scoring 90%+ against the job ad. It checks my Gmail regularly, so every reply (interview, rejection or confirmation) lands on the dashboard without me lifting a finger.**
 
 ## What it does
 
@@ -29,7 +29,7 @@ Job hunting in sales and marketing is a volume game, but generic CVs get filtere
 | 🔎 | [`job_search/`](job_search/) | Searches LinkedIn, IrishJobs, Jobs.ie and Indeed for roles posted in the last 24–48h, then drops roles needing a language you don't speak, a visa you don't hold, far-too-senior titles, and companies you've already applied to. |
 | 📝 | [`resume_engine/`](resume_engine/) | Generates a one-column, ATS-safe `.docx` per job. Bullets follow Google's **X-Y-Z** formula, are chosen per role type (SDR, AE, account manager, marketing, field sales) and echo the job ad's wording. Scores keyword coverage and flags anything under 90%. |
 | 📊 | [`dashboard/`](dashboard/) | A single-file web app: stat cards, weekly activity, reminders, drag-and-drop board, calendar, analytics, contacts, follow-up email drafts and 4 accent themes. Runs on claude.ai with a shared database, or locally in demo mode. |
-| 📬 | [`gmail_tracker/`](gmail_tracker/) | Classifies application emails as positive / rejection / confirmation, maps them to the right application and moves its stage (Applied → Interview → Offer / Rejected). Ignores one-time codes and login links by design. |
+| 📬 | [`gmail_tracker/`](gmail_tracker/) | Checks Gmail on a regular schedule (hourly by default), classifies application emails as positive / rejection / confirmation, maps them to the right application and moves its stage (Applied → Interview → Offer / Rejected). Ignores one-time codes and login links by design. |
 | 🤖 | [`agent/PLAYBOOK.md`](agent/PLAYBOOK.md) | The operating rules the AI agent follows: what it may do on its own, and when it must stop and ask. |
 
 ## How it works
