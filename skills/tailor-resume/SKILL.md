@@ -1,6 +1,6 @@
 ---
 name: tailor-resume
-description: Write one tailored, ATS-friendly resume for a specific job ad using Google's X-Y-Z bullet formula and a 90%+ keyword-match check, without inventing experience. Use when the user pastes a job description and says "tailor my resume", "make my CV fit this job", or "score my resume against this ad".
+description: Write one tailored, ATS-friendly resume for a specific job ad using Google's X-Y-Z bullet formula and an ATS Hound score (80% minimum, aim 90%+), without inventing experience. Use when the user pastes a job description and says "tailor my resume", "make my CV fit this job", or "score my resume against this ad".
 ---
 
 # Tailor Resume
@@ -14,7 +14,7 @@ description: Write one tailored, ATS-friendly resume for a specific job ad using
    - `keywords` - the list from step 3
    - `overrides` - optional per-bullet rewrites (`"<experience id>.<index>": "..."`) that echo the ad, still X-Y-Z and still true
 5. Run `python ${CLAUDE_PLUGIN_ROOT}/resume_engine/tailor.py profiles/me.json jobs/<company>.json`.
-6. If the score is under 90%, add missing keywords only where the user genuinely has that skill; otherwise tell the user which gaps are real.
+6. Humanise the wording and score it with `ats_hound/ats_hound.py`. If the score is under 80%, add missing keywords only where the user genuinely has that skill; otherwise tell the user which gaps are real.
 7. Return the file path, the score, and the 2-3 strongest lines for this job.
 
 Rules: black text, one column, no visa status, no invented metrics, no jargon the user wouldn't say out loud.

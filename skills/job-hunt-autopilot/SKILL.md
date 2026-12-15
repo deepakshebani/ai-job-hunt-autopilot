@@ -1,6 +1,6 @@
 ---
 name: job-hunt-autopilot
-description: Run a full AI-assisted job search - find roles posted in the last 24-48h, filter out bad fits, write a tailored ATS resume per job (Google X-Y-Z bullets, 90%+ keyword match), help apply in the user's own browser, log every application on a dashboard and track Gmail replies. Use when the user says "help me apply for jobs", "find me jobs and apply", "job hunt", "track my applications", or "set up my job search".
+description: Run a full AI-assisted job search - find roles posted in the last 24-48h, filter out bad fits, write a tailored ATS resume per job (Google X-Y-Z bullets, humanised, ATS Hound score 80%+), help apply in the user's own browser, log every application on a dashboard and track Gmail replies. Use when the user says "help me apply for jobs", "find me jobs and apply", "job hunt", "track my applications", or "set up my job search".
 ---
 
 # Job Hunt Autopilot
@@ -14,6 +14,9 @@ Plugin files live at `${CLAUDE_PLUGIN_ROOT}` (if installed as a plain skill, the
 - `gmail_tracker/classify.py` - reply classifier
 - `job_search/search.py` - fresh-job search (needs FIRECRAWL_API_KEY)
 - `agent/PLAYBOOK.md` - full operating rules (read it once at the start)
+- `docs/RULES.md` - every house rule; `docs/WORKFLOW.md` - the 10-step v2 workflow
+- `ats_hound/ats_hound.py` - ATS score + humanise check (80% minimum, aim 90%+)
+- `project_pool/project_pool.json` - format for the projects a resume may feature
 
 ## 1. Set up (first run only)
 
@@ -28,7 +31,8 @@ Plugin files live at `${CLAUDE_PLUGIN_ROOT}` (if installed as a plain skill, the
 2. **Read** each shortlisted job ad and pick 15-20 keywords.
 3. **Tailor**: write `jobs/<company>.json` (summary, competencies, keywords, `kind`, optional per-bullet `overrides` that echo the ad's wording where true), then run
    `python resume_engine/tailor.py profiles/me.json jobs/<company>.json`.
-   Rework until the score is **90%+**. Never invent experience or metrics.
+   Humanise it (plain verbs, no AI phrases, no em dashes), then score it: `python ats_hound/ats_hound.py resume.md job.txt`.
+   Rework with true keywords only until it scores **80%+ (aim 90%+)**. Never invent experience or metrics.
 4. **Apply** in the user's browser session. Prefer simple forms; use only answer-bank facts.
 5. **Log** each submission on the dashboard straight away: company, role, date, source, resume file, answers given, follow-up date (+7 days).
 6. **Close** the tab after each submission.

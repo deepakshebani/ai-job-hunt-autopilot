@@ -12,7 +12,7 @@
 ![Claude](https://img.shields.io/badge/Agent-Claude-56307d)
 ![License](https://img.shields.io/badge/License-MIT-a2431f)
 
-**[My results](#my-real-results) · [Features](#dashboard-features) · [Quick start](#quick-start) · [Claude skill](#use-it-as-a-claude-skill)**
+**[My results](#my-real-results) · [What's new in v2](#whats-new-in-v2) · [Features](#dashboard-features) · [Quick start](#quick-start) · [Claude skill](#use-it-as-a-claude-skill)**
 
 <img src="docs/images/my-results.png" alt="My real Job Hunt Autopilot dashboard" width="900">
 
@@ -58,6 +58,23 @@ Job hunting in sales and marketing is a volume game, but generic CVs get filtere
 | 📊 | [`dashboard/`](dashboard/) | A single-file web app: stat cards, weekly activity, reminders, drag-and-drop board, calendar, analytics, contacts, follow-up email drafts and 4 accent themes. Runs on claude.ai with a shared database, or locally in demo mode. |
 | 📬 | [`gmail_tracker/`](gmail_tracker/) | Checks Gmail on a regular schedule (hourly by default), classifies application emails as positive / rejection / confirmation, maps them to the right application and moves its stage (Applied → Interview → Offer / Rejected). Ignores one-time codes and login links by design. |
 | 🤖 | [`agent/PLAYBOOK.md`](agent/PLAYBOOK.md) | The operating rules the AI agent follows: what it may do on its own, and when it must stop and ask. |
+
+## What's new in v2
+
+The pipeline has grown from a laptop script into a 10-step workflow run by nine agents, with an hourly cloud run and a phone-first dashboard.
+
+| | What | Where |
+|---|---|---|
+| 🧭 | **10-step workflow**: find, shortlist, read the JD, build, humanise, score, review, apply, log, monitor | [`docs/WORKFLOW.md`](docs/WORKFLOW.md) |
+| 📏 | **All the rules** in one place: shortlist filters, resume house rules, humanise, scoring, applying, never-do list, inbox, outreach | [`docs/RULES.md`](docs/RULES.md) |
+| 🐕 | **ATS Hound**: a CVWolf-style ATS score plus an AI-wording check. **80% minimum, aim for 90%+**, true keywords only | [`ats_hound/`](ats_hound/) |
+| 🗂️ | **Project pool**: the only projects a resume may feature; the 6 best fits are picked per job | [`project_pool/`](project_pool/) |
+| ✍️ | **Resume prompt v5**: the meta-prompt behind every tailored resume (the house rules override it) | [`docs/RESUME_PROMPT_v5.md`](docs/RESUME_PROMPT_v5.md) |
+| 🤖 | **Nine agents**: Coordinator, Scout, Screener, Resume Writer, Resume QA, ATS Hound, Tracker, Inbox Monitor, Outreach Drafter | [`docs/AGENTS.md`](docs/AGENTS.md) |
+| ☁️ | **Cloud run**: hourly checks, a daily full run, phone requests queue, Run now, run history | [`docs/WORKFLOW.md#cloud-run`](docs/WORKFLOW.md#cloud-run) |
+| 📱 | **Phone dashboard**: quick resume from a job link, Word preview and download, find jobs, outreach drafts, inspiration resumes, agents HQ | [`docs/WORKFLOW.md#dashboard-views`](docs/WORKFLOW.md#dashboard-views) |
+
+> The v2 figures and rules supersede the 90% keyword target described below for v1.
 
 ## How it works
 
@@ -208,6 +225,9 @@ ai-job-hunt-autopilot/
 ├── dashboard/            index.html (single file, demo mode built in)
 ├── gmail_tracker/        classify.py · sample emails
 ├── job_search/           search.py (Firecrawl API)
+├── ats_hound/            ats_hound.py · dictionary.json · examples/ (ATS score + humanise check)
+├── project_pool/         project_pool.json · README.md
+├── docs/                 WORKFLOW.md · RULES.md · AGENTS.md · RESUME_PROMPT_v5.md
 ├── agent/                PLAYBOOK.md (agent operating rules)
 ├── skills/               Claude skills: job-hunt-autopilot · tailor-resume
 ├── .claude-plugin/       plugin + marketplace manifests
