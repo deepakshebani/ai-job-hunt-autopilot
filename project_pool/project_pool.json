@@ -1,0 +1,127 @@
+[
+  {
+    "id": "boston-pizza",
+    "order": 1,
+    "name": "Boston Pizza Ireland Consulting Project",
+    "source": "DCU",
+    "when": "Feb–Apr 2025",
+    "summary": "Led a five-member DCU consultancy team on an expansion strategy for the Wine & Dine concept: market research, competitor benchmarking, a landlord-ready pitch deck with ROI break-even (138% Year 1 return, nine-month payback), a social media and loyalty plan, and a weekly roadmap with KPI dashboards. Won stakeholder approval.",
+    "use_for": [
+      "Account management",
+      "Sales / BD",
+      "Marketing",
+      "Strategy",
+      "Analytical roles"
+    ]
+  },
+  {
+    "id": "ors-tableau",
+    "order": 2,
+    "name": "ORS Healthcare Tableau Dashboard",
+    "source": "DCU",
+    "when": "Mar–Apr 2025",
+    "summary": "Cleaned and blended UNICEF data (2000–2022) in Tableau Prep and built an interactive Tableau dashboard (map, trends, top-10, GDP scatter) published on Tableau Public.",
+    "use_for": [
+      "Analytical roles",
+      "Reporting",
+      "Marketing analytics",
+      "Ops"
+    ]
+  },
+  {
+    "id": "quarto-python",
+    "order": 3,
+    "name": "Python Quarto Report",
+    "source": "DCU",
+    "when": "2025",
+    "summary": "pandas, NumPy and Plotly analysis of global treatment coverage, published as a reproducible HTML report.",
+    "use_for": [
+      "Analytical roles",
+      "Data",
+      "Reporting"
+    ],
+    "link": "https://deepakshebani.github.io/Deepak_report/"
+  },
+  {
+    "id": "n8n-openai",
+    "order": 4,
+    "name": "n8n + OpenAI Daily Dashboard",
+    "source": "Personal",
+    "when": "Nov 2025",
+    "summary": "AI agent workflow in n8n using GPT-4o-mini that connects 5+ APIs (Google Calendar, Sheets, OpenWeather, Gmail) to send a daily briefing email.",
+    "use_for": [
+      "SaaS sales",
+      "AI / tech",
+      "Automation",
+      "RevOps"
+    ]
+  },
+  {
+    "id": "sf-flows",
+    "order": 5,
+    "name": "Salesforce Automation Flows",
+    "source": "GitHub",
+    "when": "Dec 2025",
+    "summary": "Real-world Salesforce Flows for sales and service processes built in Flow Builder, such as an autolaunched booking-cancellation flow with fault paths and error handling.",
+    "use_for": [
+      "Salesforce / CRM",
+      "RevOps",
+      "SaaS sales",
+      "Customer success"
+    ],
+    "link": "https://github.com/deepakshebani/salesforce-automation-flows"
+  },
+  {
+    "id": "job-autopilot",
+    "order": 6,
+    "name": "AI Job Hunt Autopilot",
+    "source": "GitHub",
+    "when": "Oct 2026",
+    "summary": "Claude agent workflow that researches targets, tailors resumes and prepared 40 applications in 2 days, with an open-source playbook.",
+    "use_for": [
+      "AI / tech sales",
+      "SDR / BDR",
+      "Ops"
+    ],
+    "link": "https://github.com/deepakshebani/ai-job-hunt-autopilot"
+  },
+  {
+    "id": "funnel-dashboard",
+    "order": 7,
+    "name": "Live Funnel Dashboard",
+    "source": "Personal",
+    "when": "Oct 2026",
+    "summary": "Cloud-hosted dashboard tracking pipeline stages, conversion and weekly activity.",
+    "use_for": [
+      "Sales",
+      "Pipeline / RevOps",
+      "Account management"
+    ]
+  },
+  {
+    "id": "gmail-tracker",
+    "order": 8,
+    "name": "Gmail Reply Tracker",
+    "source": "Personal",
+    "when": "Oct 2026",
+    "summary": "AI classifier that reads replies hourly and updates each contact's stage.",
+    "use_for": [
+      "Sales ops",
+      "SDR / BDR",
+      "Automation"
+    ]
+  },
+  {
+    "id": "sme-activation",
+    "order": 9,
+    "name": "SME Activation Campaign",
+    "source": "Tech Mahindra",
+    "when": "2023",
+    "summary": "Email and phone campaign that doubled first-time activations among dormant SME advertisers; became the team playbook.",
+    "use_for": [
+      "SDR / BDR",
+      "SMB sales",
+      "Marketing"
+    ]
+  }
+]
